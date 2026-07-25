@@ -1,0 +1,160 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="row mb-4">
+
+    <div class="col-md-4">
+
+        <div class="glass-card text-center">
+
+            <h5>👨‍🎓 Students</h5>
+
+            <h1>{{ total_students }}</h1>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="glass-card text-center">
+
+            <h5>📚 Courses</h5>
+
+            <h1>{{ total_courses }}</h1>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="glass-card text-center">
+
+            <h5>🎂 Avg Age</h5>
+
+            <h1>{{ average_age }}</h1>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="glass-card">
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+
+<h2>
+
+👨‍🎓 Students
+
+</h2>
+
+<a href="/add" class="btn btn-success">
+
+<i class="bi bi-person-plus-fill"></i>
+
+Add Student
+
+</a>
+
+</div>
+<div class="row mb-4">
+
+    <div class="col-md-6">
+
+        <input
+            type="text"
+            id="searchInput"
+            class="form-control form-control-lg"
+            placeholder="🔍 Search by name, course or email...">
+
+    </div>
+
+</div>
+<table class="table table-hover align-middle text-white">
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Name</th>
+<th>Age</th>
+<th>Course</th>
+<th>Email</th>
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="studentTable">
+
+{% for student in students %}
+
+<tr>
+
+<td>{{ student.id }}</td>
+
+<td>
+
+<div class="d-flex align-items-center">
+
+<div class="avatar me-3">
+
+{{ student.name[0]|upper }}
+
+</div>
+
+<div>
+
+{{ student.name }}
+
+</div>
+
+</div>
+
+</td>
+
+<td>{{ student.age }}</td>
+
+<td>{{ student.course }}</td>
+
+<td>{{ student.email }}</td>
+
+<td>
+
+<a
+href="{{ url_for('update_student', id=student.id) }}"
+class="btn btn-warning btn-sm">
+
+<i class="bi bi-pencil-square"></i>
+
+</a>
+
+<a
+href="{{ url_for('delete_student', id=student.id) }}"
+class="btn btn-danger btn-sm"
+onclick="return confirm('Delete this student?')">
+
+<i class="bi bi-trash"></i>
+
+</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+</div>
+
+{% endblock %}

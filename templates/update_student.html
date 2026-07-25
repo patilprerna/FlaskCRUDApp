@@ -1,0 +1,77 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="glass-card">
+
+<h2 class="text-center mb-4">
+
+✏️ Update Student
+
+</h2>
+
+<form method="POST">
+
+<div class="mb-3">
+
+<label>Name</label>
+
+<input
+type="text"
+class="form-control"
+name="name"
+value="{{ student.name }}"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label>Age</label>
+
+<input
+type="number"
+class="form-control"
+name="age"
+value="{{ student.age }}"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label>Course</label>
+
+<input
+type="text"
+class="form-control"
+name="course"
+value="{{ student.course }}"
+required>
+
+</div>
+
+<div class="mb-4">
+
+<label>Email</label>
+
+<input
+type="email"
+class="form-control"
+name="email"
+value="{{ student.email }}"
+required>
+
+</div>
+
+<button class="btn btn-warning w-100">
+
+Update Student
+
+</button>
+
+</form>
+
+</div>
+
+{% endblock %}

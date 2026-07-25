@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="glass-card p-5 text-center">
+
+    <h1 class="display-4 fw-bold">
+        🎓 Student Management System
+    </h1>
+
+    <p class="lead mt-3">
+        Flask • SQLAlchemy • SQLite • Bootstrap 5
+    </p>
+
+    <hr>
+
+<div class="mt-5">
+
+    <a href="/add" class="btn btn-success btn-lg me-3">
+        <i class="bi bi-person-plus-fill"></i>
+        Add Student
+    </a>
+
+    <a href="/students" class="btn btn-info btn-lg">
+        <i class="bi bi-table"></i>
+        View Students
+    </a>
+
+</div>
+
+</div>
+
+{% endblock %}
