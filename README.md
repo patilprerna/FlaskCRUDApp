@@ -37,6 +37,16 @@ A modern **Flask CRUD (Create, Read, Update, Delete)** web application built wit
 
 ---
 
+## 🌐 Live Demo
+
+🚀 **The project is successfully deployed and live!**
+
+👉 **Try it here:** https://flaskcrudapp-5a6s.onrender.com/
+
+> Experience the complete Student Management System online without any local setup.
+
+---
+
 ## 📂 Project Structure
 
 ```text
@@ -168,8 +178,6 @@ pip install -r requirements.txt
 ## 👨‍💻 Author
 
 **Prerna Patil**
-
-B.Tech – Artificial Intelligence & Machine Learning
 
 ---
 
